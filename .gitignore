@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+.pnp.cjs
+.pnp.loader.mjs
+
+# Next.js build output
+.next/
+out/
+
+# Next.js cache
+.next/cache/
+.vercel/
+.turbo/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Coverage
+coverage/
+
+# Production builds
+build/
+dist/
+
+# Env files
+.env
+.env.*
+.env.local
+.env.*.local
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Lint/TS caches
+.eslintcache
+*.tsbuildinfo
+
+# Misc
+*.swp
+*.swo
+
+# Parcel/Vite caches
+.parcel-cache/
+.vite/
